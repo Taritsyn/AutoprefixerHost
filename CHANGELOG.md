@@ -1,6 +1,9 @@
 Change log
 ==========
 
+## v3.3.1 - November 28, 2026
+ * Added support for the Autoprefixer version 10.7.1
+
 ## v3.3.0 - November 20, 2026
  * Added support for the Autoprefixer version 10.7.0
 
