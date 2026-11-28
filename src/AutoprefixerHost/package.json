@@ -3,9 +3,9 @@
   "version": "3.3.0",
   "devDependencies": {
     "@babel/cli": "7.29.7",
-    "@babel/core": "7.29.13",
+    "@babel/core": "7.29.16",
     "@babel/preset-env": "7.29.14",
-    "terser": "5.51.3"
+    "terser": "5.51.4"
   },
   "scripts": {
     "transpile-autoprefixer-combined-es6": "babel --out-dir ./Resources --config-file ./.babelrc ./Resources/autoprefixer-combined.es6",
